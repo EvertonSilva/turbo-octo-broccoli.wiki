@@ -27,3 +27,16 @@
    + Proficiência em informática: Básica
    + Deficiência: Motora, daltonismo, cegueira
 
+## Atividades de Negócio
+
+- Cadastrar comércios, suas informações e produtos e/ou serviços
+- Cadastrar perfil dos consumidores
+- Buscar produtos e/ou serviços
+- Gerar relatórios gerenciais sobre a plataforma e os dados desta
+
+## Regras de Negócio
+
+- **RN01: Cadastro básico de informações dos Comerciantes**
+    Inicialmente, os comerciantes terão a oportunidade de cadastrar informações básicas sobre seu estabelecimento, apenas.
+- **RN02: Cadastro personalizado das informações dos Comerciantes**
+    Após contratação de assinatura premium dos serviços da plataforma, o comerciante poderá postar informações mais relevantes e em maior quantidade sobre seu estabelecimento.
