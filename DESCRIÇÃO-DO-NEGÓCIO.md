@@ -1,4 +1,4 @@
-## Trabalhadores de Negócio (*realizam funções no negócio)
+****## Trabalhadores de Negócio (*realizam funções no negócio)
 - Equipe idealizadora e desenvolvedora
     + Atribuições:
         * Desenvolver a plataforma
