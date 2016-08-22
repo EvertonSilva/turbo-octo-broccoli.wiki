@@ -36,6 +36,11 @@ Obs: O projeto tem caráter intermediário, pois está entre os comerciantes e s
 - Gerar relatórios gerenciais sobre a plataforma e os dados desta
 
 ## Regras de Negócio
+- **RN01: **
+    
+- **RN02: **
+    
+Anotações:
 - **RN01: Cadastro básico de informações dos Comerciantes**
     Inicialmente, os comerciantes terão a oportunidade de cadastrar informações básicas sobre seu estabelecimento, apenas.
 - **RN02: Cadastro personalizado das informações dos Comerciantes**
