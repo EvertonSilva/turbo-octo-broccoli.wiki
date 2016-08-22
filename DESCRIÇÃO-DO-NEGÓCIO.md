@@ -1,3 +1,10 @@
+## Descrição Textual do Negócio
+Atualmente, informações sobre comércios podem ser adquiridas através de catálogos que contém uma relação dos comércios de determinada localidade, listas telefonicas ou similares, todos com difícil acesso e custosos para manter atualizados.
+O contato estabelecido entre consumidor e comerciante, na maior parte das vezes, nasce de duas possíveis formas:
+Interesse do consumidor sobre produtos e/ou serviços; e
+Necessidade do comerciante em atingir mais clientes.
+
+
 ## Trabalhadores de Negócio (realizam funções no negócio)
 - Equipe idealizadora e desenvolvedora
     + Atribuições:
