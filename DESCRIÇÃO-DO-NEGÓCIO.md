@@ -15,7 +15,6 @@
 Obs: O projeto tem caráter intermediário, pois está entre os comerciantes e seus consumidores, por isso, os trabalhadores de negócio são a própria equipe desenvolvedora; Normalmente, os trabalhadores seriam as pessoas que realizam as funções efetivas.
 
 ## Atores de Negócio (usufruem do negócio)
-
 - Consumidor
    + Atribuições: Busca por produtos e/ou serviços
    + Escolaridade: Ensino Fundamental Incompleto
@@ -31,14 +30,12 @@ Obs: O projeto tem caráter intermediário, pois está entre os comerciantes e s
    + Deficiência: Motora, daltonismo, cegueira
 
 ## Atividades de Negócio
-
 - Cadastrar comércios, suas informações e produtos e/ou serviços
 - Cadastrar perfil dos consumidores
 - Buscar produtos e/ou serviços
 - Gerar relatórios gerenciais sobre a plataforma e os dados desta
 
 ## Regras de Negócio
-
 - **RN01: Cadastro básico de informações dos Comerciantes**
     Inicialmente, os comerciantes terão a oportunidade de cadastrar informações básicas sobre seu estabelecimento, apenas.
 - **RN02: Cadastro personalizado das informações dos Comerciantes**
