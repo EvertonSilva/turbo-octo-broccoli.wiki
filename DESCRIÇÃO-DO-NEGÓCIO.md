@@ -1,4 +1,4 @@
-## Trabalhadores de Negócio (*realizam funções no negócio)
+## Trabalhadores de Negócio (realizam funções no negócio)
 - Equipe idealizadora e desenvolvedora
     + Atribuições:
         * Desenvolver a plataforma
@@ -12,7 +12,7 @@
     + Escolaridade: Ensino Superior Completo
     + Faixa etária: 30 à 60
 
-* O projeto tem caráter intermediário, pois está entre os comerciantes e seus consumidores, por isso, os trabalhadores de negócio são a própria equipe desenvolvedora; Normalmente, os trabalhadores seriam as pessoas que realizam as funções efetivas.
+Obs: O projeto tem caráter intermediário, pois está entre os comerciantes e seus consumidores, por isso, os trabalhadores de negócio são a própria equipe desenvolvedora; Normalmente, os trabalhadores seriam as pessoas que realizam as funções efetivas.
 
 ## Atores de Negócio (usufruem do negócio)
 
