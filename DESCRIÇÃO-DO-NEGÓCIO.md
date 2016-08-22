@@ -1,7 +1,7 @@
 ## Descrição Textual do Negócio e Problemática
 Seja em uma pequena cidade ou numa grande metrópole, a dificuldade de localizar lojas e prestadoras de serviços existe, o processo pode ser árduo e demandar grande disponibilidade de tempo.
 
-Atualmente, informações sobre comércios podem ser adquiridas através de catálogos que contém uma relação dos comércios de determinada localidade, listas telefonicas ou similares, todos com difícil acesso e custosos para manter atualizados.
+Atualmente, informações sobre comércios podem ser adquiridas através de catálogos que contém uma relação dos comércios de determinada localidade, listas telefônicas ou similares, todos com difícil acesso e custosos para manter atualizados.
 
 O contato estabelecido entre consumidor e comerciante, na maior parte das vezes, nasce de duas possíveis formas:
 - Interesse do consumidor sobre produtos e/ou serviços;
