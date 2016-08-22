@@ -30,9 +30,9 @@ Obs: O projeto tem caráter intermediário, pois está entre os comerciantes e s
    + Deficiência: Motora, daltonismo, cegueira
 
 ## Atividades de Negócio
-- Cadastrar comércios, suas informações e produtos e/ou serviços
+- Cadastrar informações dos comércios, seus produtos e/ou serviços
 - Cadastrar perfil dos consumidores
-- Buscar produtos e/ou serviços
+- Buscar produtos e/ou serviços, por parte dos consumidores
 - Gerar relatórios gerenciais sobre a plataforma e os dados desta
 
 ## Regras de Negócio
