@@ -25,7 +25,7 @@ Quando se quer informações sobre dado comércio, o consumidor tem a opção de
     + Escolaridade: Ensino Superior Completo
     + Faixa etária: 30 à 60
 
-Obs: O projeto tem caráter intermediário, pois está entre os comerciantes e seus consumidores, por isso, os trabalhadores de negócio são a própria equipe desenvolvedora; Normalmente, os trabalhadores seriam as pessoas que realizam as funções efetivas.
+Obs: O projeto tem caráter intermediário, pois está entre os comerciantes e seus consumidores, por isso, os trabalhadores de negócio é a própria equipe desenvolvedora; Normalmente, os trabalhadores seriam as pessoas que realizam as funções do negócio.
 
 ## Atores de Negócio (usufruem do negócio)
 - Consumidor
