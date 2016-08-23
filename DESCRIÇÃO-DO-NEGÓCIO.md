@@ -43,16 +43,13 @@ Obs: O projeto tem caráter intermediário, pois está entre os comerciantes e s
    + Deficiência: Motora, daltonismo, cegueira
 
 ## Atividades de Negócio
-Ñ faz mto sentido...
 
-{
+Permitir que consumidores, interessados em um determinado produto/serviço, encontrem estes entre os comerciantes da cidade de forma simples e intuitiva. (Problema?)
 
-- Cadastrar informações dos comércios, seus produtos e/ou serviços
-- Cadastrar perfil dos consumidores
-- Buscar produtos e/ou serviços, por parte dos consumidores
-- Gerar relatórios gerenciais sobre a plataforma e os dados desta
-
-}
+- Dispor de informações dos comércios (contato, endereço, produtos e/ou serviços)
+- Dispor de informações dos consumidores
+- Prover meio de encontrar produtos e/ou serviços, aos consumidores
+- Gerar relatórios gerenciais aos comerciantes
 
 ## Regras de Negócio
 - **RN01: **
