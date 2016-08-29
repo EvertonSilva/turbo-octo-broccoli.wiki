@@ -1,4 +1,4 @@
-## Descrição da Solução
+## Proposta de Solução
 ...
 
 ## Envolvidos na Solução
