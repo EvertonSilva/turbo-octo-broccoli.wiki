@@ -1,5 +1,5 @@
 ## Descrição da Solução
-
+...
 
 ## Envolvidos na Solução
 - Equipe idealizadora e desenvolvedora
@@ -16,3 +16,4 @@
     + Faixa etária: 30 à 60
 
 ## Requisitos
+...
