@@ -21,7 +21,7 @@ Quando se quer informações sobre dado comércio, o consumidor tem a opção de
 
 - Consultores
     + Atribuições:
-        * Auxiliar no processo de desenvolvimento do produto em áreas como marketing, design, gestão estratégica e afins.
+        * Auxiliar no processo de desenvolvimento do produto em áreas como: Marketing, Design, Gestão Estratégica e afins.
     + Escolaridade: Ensino Superior Completo
     + Faixa etária: 30 à 60
 
