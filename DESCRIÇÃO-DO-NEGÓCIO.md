@@ -14,7 +14,7 @@ Quando se quer informações sobre dado comércio, o consumidor tem a opção de
 ## Trabalhadores de Negócio (realizam funções no negócio)
 - Equipe idealizadora e desenvolvedora
     + Atribuições:
-        * Desenvolver a plataforma
+        * Desenvolver a plataforma que supra as deficiências do mercado
         * Gerenciar o “negócio” (Google Analytics, feedback dos usuários, contato com os comerciantes, etc.)
     + Escolaridade: Ensino Superior Incompleto
     + Faixa etária: 18 à 40
