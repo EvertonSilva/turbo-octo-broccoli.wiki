@@ -38,8 +38,7 @@ Permitir que consumidores, interessados em um determinado produto/serviço, enco
 
 - Dispor de informações dos comércios (contato, endereço, produtos e/ou serviços);
 - Dispor de informações dos consumidores;
-- Prover meio de encontrar produtos e/ou serviços, aos consumidores;
-- Gerar relatórios gerenciais aos comerciantes [duvidoso];
+- Prover meio de encontrar produtos e/ou serviços, aos consumidores.
 
 ## Regras de Negócio
 **RN01:** Anúncio Básico
