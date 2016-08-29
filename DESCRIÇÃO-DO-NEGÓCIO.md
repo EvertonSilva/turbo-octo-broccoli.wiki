@@ -44,20 +44,14 @@ Obs: O projeto tem caráter intermediário, pois está entre os comerciantes e s
 
 ## Atividades de Negócio
 
-Permitir que consumidores, interessados em um determinado produto/serviço, encontrem estes entre os comerciantes da cidade de forma simples e intuitiva. (Problema?)
+Permitir que consumidores, interessados em um determinado produto/serviço, encontrem estes entre os comerciantes da cidade de forma simples e intuitiva.
 
-- Dispor de informações dos comércios (contato, endereço, produtos e/ou serviços)
-- Dispor de informações dos consumidores
-- Prover meio de encontrar produtos e/ou serviços, aos consumidores
-- Gerar relatórios gerenciais aos comerciantes
+- Dispor de informações dos comércios (contato, endereço, produtos e/ou serviços);
+- Dispor de informações dos consumidores;
+- Prover meio de encontrar produtos e/ou serviços, aos consumidores;
+- Gerar relatórios gerenciais aos comerciantes;
 
 ## Regras de Negócio
-- **RN01: **
+- **RN01:** Permitir a publicação de anúncios
     
-- **RN02: **
-    
-Anotações:
-- **RN01: Cadastro básico de informações dos Comerciantes**
-    Inicialmente, os comerciantes terão a oportunidade de cadastrar informações básicas sobre seu estabelecimento, apenas.
-- **RN02: Cadastro personalizado das informações dos Comerciantes**
-    Após contratação de assinatura premium dos serviços da plataforma, o comerciante poderá postar informações mais relevantes e em maior quantidade sobre seu estabelecimento.
+- **RN02:** Permitir que o comerciante personalize a página da sua loja
