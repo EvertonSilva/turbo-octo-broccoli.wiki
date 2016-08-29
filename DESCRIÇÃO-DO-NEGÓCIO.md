@@ -12,20 +12,6 @@ Ambos apresentam problemas em sua efetividade, há dificuldade em se saber com q
 Quando se quer informações sobre dado comércio, o consumidor tem a opção de pesquisar algo sobre o assunto na internet, dependendo de contribuições de outros internautas; A pessoa pode acessar um site ou portal mantido pela organização, caso essa o tenha; Ou, na pior da hipóteses, o cliente tem de procurar o produto e/ou serviço manualmente, entre as diversas lojas e prestadoras de algum de serviço da cidade.
 
 ## Trabalhadores de Negócio (realizam funções no negócio)
-- Equipe idealizadora e desenvolvedora
-    + Atribuições:
-        * Desenvolver a plataforma que supra as deficiências do mercado
-        * Gerenciar o “negócio” (Google Analytics, feedback dos usuários, contato com os comerciantes, etc.)
-    + Escolaridade: Ensino Superior Incompleto
-    + Faixa etária: 18 à 40
-
-- Consultores
-    + Atribuições:
-        * Auxiliar no processo de desenvolvimento do produto em áreas como: Marketing, Design, Gestão Estratégica e afins.
-    + Escolaridade: Ensino Superior Completo
-    + Faixa etária: 30 à 60
-
-Obs: O projeto tem caráter intermediário, pois está entre os comerciantes e seus consumidores, por isso, os trabalhadores de negócio é a própria equipe desenvolvedora; Normalmente, os trabalhadores seriam as pessoas que realizam as funções do negócio.
 
 ## Atores de Negócio (usufruem do negócio)
 - Consumidor
@@ -41,6 +27,20 @@ Obs: O projeto tem caráter intermediário, pois está entre os comerciantes e s
    + Faixa etária: 20 à 60
    + Proficiência em informática: Básica
    + Deficiência: Motora, daltonismo, cegueira
+
+## Envolvidos na Solução
+- Equipe idealizadora e desenvolvedora
+    + Atribuições:
+        * Desenvolver a plataforma que supra as deficiências do mercado
+        * Gerenciar o “negócio” (Google Analytics, feedback dos usuários, contato com os comerciantes, etc.)
+    + Escolaridade: Ensino Superior Incompleto
+    + Faixa etária: 18 à 40
+
+- Consultores
+    + Atribuições:
+        * Auxiliar no processo de desenvolvimento do produto em áreas como: Marketing, Design, Gestão Estratégica e afins.
+    + Escolaridade: Ensino Superior Completo
+    + Faixa etária: 30 à 60
 
 ## Atividades de Negócio
 
