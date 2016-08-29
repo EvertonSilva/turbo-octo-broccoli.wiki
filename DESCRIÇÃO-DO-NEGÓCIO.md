@@ -12,6 +12,7 @@ Ambos apresentam problemas em sua efetividade, há dificuldade em se saber com q
 Quando se quer informações sobre dado comércio, o consumidor tem a opção de pesquisar algo sobre o assunto na internet, dependendo de contribuições de outros internautas; A pessoa pode acessar um site ou portal mantido pela organização, caso essa o tenha; Ou, na pior da hipóteses, o cliente tem de procurar o produto e/ou serviço manualmente, entre as diversas lojas e prestadoras de algum de serviço da cidade.
 
 ## Trabalhadores de Negócio (realizam funções no negócio)
+...
 
 ## Atores de Negócio (usufruem do negócio)
 - Consumidor
