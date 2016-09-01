@@ -1,5 +1,8 @@
 ## Proposta de Solução
-...
+
+Pensando nesse problema, o desenvolvimento de uma plataforma web, se mostra a mais assertiva na solução de diminuir a distância entre consumidores e comerciantes, devido ao caráter ubíquo das aplicações web e sua interoperabilidade em diferentes tipos de dispositivos.
+
+O objetivo é elevar a comodidade dos consumidores que estão à procura de produtos e serviços específicos e necessitam descobrir comerciantes que os ofereçam.
 
 ## Envolvidos na Solução
 - Equipe idealizadora e desenvolvedora
