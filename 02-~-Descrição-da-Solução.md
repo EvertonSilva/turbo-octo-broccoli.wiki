@@ -36,8 +36,8 @@ O objetivo é elevar a comodidade dos consumidores que estão à procura de prod
     <td colspan="3">Justificativa:<br>Pelo fato de “buscar coisas” ser o coração da solução.</td>
   </tr>
   <tr>
-    <td colspan="2">Dependência: -</td>
-    <td>Apoio: -</td>
+    <td>Dependência: -</td>
+    <td colspan="2">Apoio: -</td>
   </tr>
 </table>
 
