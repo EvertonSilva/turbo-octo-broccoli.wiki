@@ -43,8 +43,30 @@ O objetivo é elevar a comodidade dos consumidores que estão à procura de prod
 
 <table>
   <tr>
-    <th>Nº Req.: 02</th>
-    <th colspan="2">Nome: Página do comerciante</th>
+    <td>Nº Req.: 02</td>
+    <td colspan="2">Nome: Página do comerciante</td>
+  </tr>
+  <tr>
+    <td>Prioridade: Alta</td>
+    <td>Tipo: Não-Funcional</td>
+    <td>D.C.U.: -</td>
+  </tr>
+  <tr>
+    <td colspan="3">Descrição: <br>Todo comerciante cadastrado deve possuir uma página única na aplicação. Contemplando os seguintes dados obrigatórios:<br>Nome<br>Endereço<br>Telefone<br>Lista de produtos e/ou serviços disponíveis</td>
+  </tr>
+  <tr>
+    <td colspan="3">Justificativa:<br>Pelo fato de “buscar coisas” ser o coração da solução.</td>
+  </tr>
+  <tr>
+    <td colspan="2">Dependência: -</td>
+    <td>Apoio: -</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>Nº Req.: 02</td>
+    <td colspan="2">Nome: Página do comerciante</td>
   </tr>
   <tr>
     <td>Prioridade: Alta</td>
