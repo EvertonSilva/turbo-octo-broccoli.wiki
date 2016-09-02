@@ -21,9 +21,9 @@ O objetivo é elevar a comodidade dos consumidores que estão à procura de prod
 ## Requisitos
 <table>
   <tr>
-    <th>Nº Req.: 01</th>
-    <th>Nome: Busca por termo-chave</th>
-    <th>D.C.U.: -</th>
+    <td>Nº Req.: 01</td>
+    <td>Nome: Busca por termo-chave</td>
+    <td>D.C.U.: -</td>
   </tr>
   <tr>
     <td>Prioridade: Alta</td>
