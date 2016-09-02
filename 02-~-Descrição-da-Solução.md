@@ -22,12 +22,12 @@ O objetivo é elevar a comodidade dos consumidores que estão à procura de prod
 <table>
   <tr>
     <td>Nº Req.: 01</td>
-    <td>Nome: Busca por termo-chave</td>
-    <td>D.C.U.: -</td>
+    <td colspan="2">Nome: Busca por termo-chave</td>
   </tr>
   <tr>
     <td>Prioridade: Alta</td>
-    <td colspan="2">Tipo: Funcional</td>
+    <td>Tipo: Funcional</td>
+    <td>D.C.U.: -</td>
   </tr>
   <tr>
     <td colspan="3">Descrição: <br>O sistema deve ser capaz de encontrar comerciantes cadastrados na base de dados a partir de um termo-chave digitado pelo usuário.</td>
