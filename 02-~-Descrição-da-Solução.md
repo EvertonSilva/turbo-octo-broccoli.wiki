@@ -19,4 +19,25 @@ O objetivo é elevar a comodidade dos consumidores que estão à procura de prod
     + Faixa etária: 30 à 60
 
 ## Requisitos
-...
+<table>
+  <tr>
+    <th>Nº Req.: 01</th>
+    <th>Nome: Busca por termo-chave</th>
+    <th>D.C.U.: -</th>
+  </tr>
+  <tr>
+    <td>Prioridade: Alta</td>
+    <td colspan="2">Tipo: Funcional</td>
+  </tr>
+  <tr>
+    <td colspan="3">Descrição: <br>O sistema deve ser capaz de encontrar comerciantes cadastrados na base de dados a partir de um termo-chave digitado pelo usuário.</td>
+  </tr>
+  <tr>
+    <td colspan="3">Justificativa:<br>Pelo fato de “buscar coisas” ser o coração da solução.</td>
+  </tr>
+  <tr>
+    <td colspan="2">Dependência: -</td>
+    <td>Apoio: -</td>
+  </tr>
+</table>
+
