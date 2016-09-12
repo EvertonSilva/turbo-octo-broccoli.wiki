@@ -41,6 +41,8 @@ O objetivo é elevar a comodidade dos consumidores que estão à procura de prod
   </tr>
 </table>
 
+***
+
 <table>
   <tr>
     <td>Nº Req.: 02</td>
@@ -62,6 +64,104 @@ O objetivo é elevar a comodidade dos consumidores que estão à procura de prod
     <td>Apoio: -</td>
   </tr>
 </table>
+
+***
+
+<table>
+  <tr>
+    <td>Nº Req.: 03</td>
+    <td colspan="2">Nome: Cadastro do comerciante</td>
+  </tr>
+  <tr>
+    <td>Prioridade: Alta</td>
+    <td>Tipo: Funcional</td>
+    <td>D.C.U.: -</td>
+  </tr>
+  <tr>
+    <td colspan="3">Descrição: <br>Criar, ler, alterar e excluir um comerciante.</td>
+  </tr>
+  <tr>
+    <td colspan="3">Justificativa:<br>Necessário para consolidação da base de dados inicial da aplicação.</td>
+  </tr>
+  <tr>
+    <td colspan="2">Dependência: 02</td>
+    <td>Apoio: -</td>
+  </tr>
+</table>
+
+***
+
+<table>
+  <tr>
+    <td>Nº Req.: 04</td>
+    <td colspan="2">Nome: Customização da página do comerciante</td>
+  </tr>
+  <tr>
+    <td>Prioridade: Alta</td>
+    <td>Tipo: Funcional</td>
+    <td>D.C.U.: -</td>
+  </tr>
+  <tr>
+    <td colspan="3">Descrição: <br>O comerciante com assinatura plus ou premium pode, além das informações básicas, divulgar outros conteúdos do tipo “hipertexto” (texto, imagem, áudio, vídeo, etc.), à seu próprio gosto</td>
+  </tr>
+  <tr>
+    <td colspan="3">Justificativa:<br>É uma forma de tornar o conteúdo do comércio mais útil, ou seja, mais atraente ao consumidor que está à procura de informações mais esclarecedoras sobre o que procura, já que muitos comércios não possuem qualquer divulgação digital.</td>
+  </tr>
+  <tr>
+    <td colspan="2">Dependência: 03, 05, 06</td>
+    <td>Apoio: -</td>
+  </tr>
+</table>
+
+***
+
+<table>
+  <tr>
+    <td>Nº Req.: 05</td>
+    <td colspan="2">Nome: Assinatura plus</td>
+  </tr>
+  <tr>
+    <td>Prioridade: Alta</td>
+    <td>Tipo: Funcional</td>
+    <td>D.C.U.: -</td>
+  </tr>
+  <tr>
+    <td colspan="3">Descrição: <br>O comerciante interessado em inserir conteúdo personalizado em sua página, só o poderá fazer, após realizar assinatura mensal / trimestral / semestral ou anual.</td>
+  </tr>
+  <tr>
+    <td colspan="3">Justificativa:<br>Criar meios vantajosos tanto ao comerciante, quanto à nós, já que eles poderão ter mais intimidade com seu público, e nós tornaremos o projeto rentável.</td>
+  </tr>
+  <tr>
+    <td colspan="2">Dependência: 04</td>
+    <td>Apoio: -</td>
+  </tr>
+</table>
+
+***
+
+<table>
+  <tr>
+    <td>Nº Req.: 06</td>
+    <td colspan="2">Nome: Assinatura premium</td>
+  </tr>
+  <tr>
+    <td>Prioridade: Alta</td>
+    <td>Tipo: Funcional</td>
+    <td>D.C.U.: -</td>
+  </tr>
+  <tr>
+    <td colspan="3">Descrição: <br>Propiciando todos as opções oferecidas pela assinatura plus, também podendo ser contratada mensal / trimestral / semestral ou anualmente, a assinatura premium oferece o privilégio ao comerciante, dando-lhe acesso à relatórios gerenciais sobre estatísticas de sua página.</td>
+  </tr>
+  <tr>
+    <td colspan="3">Justificativa:<br>Além de dar novos meios de divulgação aos comerciante, o possibilita acompanhar o nível de procura registrado pelo seu comércio.</td>
+  </tr>
+  <tr>
+    <td colspan="2">Dependência: 04, 05</td>
+    <td>Apoio: -</td>
+  </tr>
+</table>
+
+***
 
 ##Produto Mínimo Viável  (MVP - Minimum Viable Product):
  
