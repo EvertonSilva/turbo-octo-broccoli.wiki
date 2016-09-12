@@ -36,7 +36,7 @@ Quando se quer informações sobre dado comércio, o consumidor tem a opção de
 
 Permitir que consumidores, interessados em um determinado produto/serviço, encontrem estes entre os comerciantes da cidade de forma simples e intuitiva.
 
-- Dispor de informações dos comércios (contato, endereço, produtos e/ou serviços);
+- Dispor de informações dos comércios (contato, endereço, produtos e/ou serviços). [Ver diagrama](https://drive.google.com/file/d/0B-iJUE4iVWBNOTI5RkhoZGk1eTA/view);
 - Dispor de informações dos consumidores;
 - Prover meio de encontrar produtos e/ou serviços, aos consumidores.
 
