@@ -54,7 +54,13 @@ O objetivo é elevar a comodidade dos consumidores que estão à procura de prod
     <td>D.C.U.: -</td>
   </tr>
   <tr>
-    <td colspan="3">Descrição: <br>Todo comerciante cadastrado deve possuir uma página única na aplicação. Contemplando os seguintes dados obrigatórios:<br>- Nome<br>- Endereço<br>- Telefone<br>- Lista de produtos/serviços disponíveis</td>
+    <td colspan="3">Descrição: <br>Todo comerciante cadastrado deve possuir uma página única na aplicação. Contemplando os seguintes dados obrigatórios:
+    <ul>
+      <li>Nome
+      <li>Endereço
+      <li>Telefone
+      <li>Lista de produtos/serviços disponíveis
+    </ul><br>- Nome<br>- Endereço<br>- Telefone<br>- Lista de produtos/serviços disponíveis</td>
   </tr>
   <tr>
     <td colspan="3">Justificativa:<br>Pelo fato de “buscar coisas” ser o coração da solução.</td>
