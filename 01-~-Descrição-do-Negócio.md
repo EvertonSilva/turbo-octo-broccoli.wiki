@@ -51,12 +51,8 @@ O comerciante deve divulgar algumas informações básicas e obrigatórias sobre
 
 **RN02:** Anúncio Personalizável
 
-O comerciante tem direito sobre um espaço de divulgação, previamente alugado, podendo escolher quais outras informações (além das básicas) serão divulgadas no anúncio.
+O comerciante tem direito sobre um espaço de divulgação, previamente alugado por um valor fixo mensal, podendo escolher quais outras informações (além das básicas) serão exibidas na página do comércio.
 
-**RN03:** Aluguel do Anúncio Personalizável
-
-O valor do aluguel do espaço de anúncio personalizável citado na RN02 terá uma faixa de valores, variantes entre os valores piso e teto, previamente estabelecidos, os demais valores dependerão da quantidade de serviços e/ou produtos disponíveis e cadastrados pelo comércio.
-
-**RN04:** Direito de Anonimato
+**RN03:** Direito de Anonimato
 
 É direito do cliente, permanecer anônimo ao buscar dado comércio, apenas utilizando o serviço de consulta às informações destes, sem comprometer sua própria privacidade.
