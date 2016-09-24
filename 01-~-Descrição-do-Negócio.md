@@ -9,7 +9,7 @@ O contato estabelecido entre consumidor e comerciante, na maior parte das vezes,
 
 Ambos apresentam problemas em sua efetividade, há dificuldade em se saber com quais produtos e/ou serviços determinado comércio trabalha, e por outro lado, os comércios, geralmente, não possuem meios de divulgação de fácil acesso e que trazem comodidade aos clientes.
 
-Quando se quer informações sobre dado comércio, o consumidor tem a opção de pesquisar algo sobre o assunto na internet, dependendo de contribuições de outros internautas; A pessoa pode acessar um site ou portal mantido pela organização, caso essa o tenha; Ou, na pior da hipóteses, o cliente tem de procurar o produto e/ou serviço manualmente, entre as diversas lojas e prestadoras de algum de serviço da cidade.
+Quando se quer informações sobre dado comércio, o consumidor tem a opção de pesquisar algo sobre o assunto na internet, dependendo de contribuições de outros internautas; A pessoa pode acessar um site ou portal mantido pela organização, caso essa o tenha; Ou, na pior das hipóteses, o cliente tem de procurar o produto e/ou serviço manualmente, entre as diversas lojas e prestadoras de algum de serviço da cidade.
 
 ## Envolvidos no Negócio (participam do negócio e beneficiam à si mesmos)
 - Consumidor
