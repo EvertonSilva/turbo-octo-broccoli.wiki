@@ -163,6 +163,8 @@ O objetivo é elevar a comodidade dos consumidores que estão à procura de prod
 
 ***
 
+http://bit.ly/2dsgwYW
+
 ##Produto Mínimo Viável  (MVP - Minimum Viable Product):
  
 MVP é uma versão do produto com um conjunto mínimo de características necessárias para que ele possa ser colocado de imediato no ar e submetido a testes que permitirão validá-lo e aprimorá-lo. Devido a natureza do projeto decidimos seguir esta abordagem e elaborar os protótipos funcionais simples, mas com a implementação das principais funcionalidades da aplicação.
