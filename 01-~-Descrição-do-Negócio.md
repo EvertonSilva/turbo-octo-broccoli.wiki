@@ -20,7 +20,7 @@ Quando se quer informações sobre dado comércio, o consumidor tem a opção de
    + Deficiência: Motora, daltonismo, cegueira
 
 - Comerciante
-   + Atribuições: Cadastro do estabelecimento e suas informações
+   + Atribuições: Disponibiliza informações sobre o estabelecimento e seus produtos e/ou serviços
    + Escolaridade: Ensino Fundamental Incompleto
    + Faixa etária: 20 à 60
    + Proficiência em informática: Básica
