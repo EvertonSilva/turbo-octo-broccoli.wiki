@@ -4,23 +4,23 @@ Seja em uma pequena cidade ou numa grande metrópole, a dificuldade de localizar
 Atualmente, informações sobre comércios podem ser adquiridas através de catálogos que contém uma relação dos comércios de determinada localidade, listas telefônicas ou similares, todos com difícil acesso e custosos para manter atualizados.
 
 O contato estabelecido entre consumidor e comerciante, na maior parte das vezes, nasce de duas possíveis formas:
-- Interesse do consumidor sobre produtos e/ou serviços;
+- Interesse do consumidor sobre produtos/serviços;
 - Necessidade do comerciante em atingir mais clientes.
 
-Ambos apresentam problemas em sua efetividade, há dificuldade em se saber com quais produtos e/ou serviços determinado comércio trabalha, e por outro lado, os comércios, geralmente, não possuem meios de divulgação de fácil acesso e que trazem comodidade aos clientes.
+Ambos apresentam problemas em sua efetividade, há dificuldade em se saber com quais produtos/serviços determinado comércio trabalha, e por outro lado, os comércios, geralmente, não possuem meios de divulgação de fácil acesso e que trazem comodidade aos clientes.
 
-Quando se quer informações sobre dado comércio, o consumidor tem a opção de pesquisar algo sobre o assunto na internet, dependendo de contribuições de outros internautas; A pessoa pode acessar um site ou portal mantido pela organização, caso essa o tenha; Ou, na pior das hipóteses, o cliente tem de procurar o produto e/ou serviço manualmente, entre as diversas lojas e prestadoras de algum de serviço da cidade.
+Quando se quer informações sobre dado comércio, o consumidor tem a opção de pesquisar algo sobre o assunto na internet, dependendo de contribuições de outros internautas; A pessoa pode acessar um site ou portal mantido pela organização, caso essa o tenha; Ou, na pior das hipóteses, o cliente tem de procurar o produto/serviço manualmente, entre as diversas lojas e prestadoras de algum de serviço da cidade.
 
 ## Envolvidos no Negócio (participam do negócio e beneficiam à si mesmos)
 - Consumidor
-   + Atribuições: Busca por produtos e/ou serviços
+   + Atribuições: Busca por produtos/serviços
    + Escolaridade: Ensino Fundamental Incompleto
    + Faixa etária: 11 à 55
    + Proficiência em informática: Básica
    + Deficiência: Motora, daltonismo, cegueira
 
 - Comerciante
-   + Atribuições: Disponibiliza informações sobre o estabelecimento e seus produtos e/ou serviços
+   + Atribuições: Disponibiliza informações sobre o estabelecimento e seus produtos/serviços
    + Escolaridade: Ensino Fundamental Incompleto
    + Faixa etária: 20 à 60
    + Proficiência em informática: Básica
@@ -36,9 +36,9 @@ Quando se quer informações sobre dado comércio, o consumidor tem a opção de
 
 Permitir que consumidores, interessados em um determinado produto/serviço, encontrem estes entre os comerciantes da cidade de forma simples e intuitiva.
 
-- Dispor de informações dos comércios (contato, endereço, produtos e/ou serviços). [Ver diagrama](https://drive.google.com/file/d/0B-iJUE4iVWBNOTI5RkhoZGk1eTA/view);
+- Dispor de informações dos comércios (contato, endereço, produtos/serviços). [Ver diagrama](https://drive.google.com/file/d/0B-iJUE4iVWBNOTI5RkhoZGk1eTA/view);
 - Dispor de informações dos consumidores;
-- Prover meio de encontrar produtos e/ou serviços, aos consumidores.
+- Prover meio de encontrar produtos/serviços, aos consumidores.
 
 ## Regras de Negócio
 **RN01:** Anúncio Básico
@@ -47,7 +47,7 @@ O comerciante deve divulgar algumas informações básicas e obrigatórias sobre
 - Nome
 - Endereço
 - Telefone
-- Lista de produtos e/ou serviços disponíveis
+- Lista de produtos/serviços disponíveis
     
 **RN02:** Anúncio Personalizável
 
