@@ -163,7 +163,10 @@ O objetivo é elevar a comodidade dos consumidores que estão à procura de prod
 
 ***
 
-http://bit.ly/2dsgwYW
+## Diagrmas
+
+[Diagrama de Casos de Uso](http://bit.ly/2dsgwYW)
+
 
 ##Produto Mínimo Viável  (MVP - Minimum Viable Product):
  
