@@ -60,7 +60,7 @@ O objetivo é elevar a comodidade dos consumidores que estão à procura de prod
       <li>Endereço
       <li>Telefone
       <li>Lista de produtos/serviços disponíveis
-    </ul><br>- Nome<br>- Endereço<br>- Telefone<br>- Lista de produtos/serviços disponíveis</td>
+    </ul>
   </tr>
   <tr>
     <td colspan="3">Justificativa:<br>Pelo fato de “buscar coisas” ser o coração da solução.</td>
