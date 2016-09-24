@@ -40,6 +40,7 @@ Permitir que consumidores, interessados em um determinado produto/serviço, enco
 - Dispor de informações dos comércios (contato, endereço, produtos/serviços). [Ver diagrama](https://drive.google.com/file/d/0B-iJUE4iVWBNOTI5RkhoZGk1eTA/view).
 
 ## Regras de Negócio
+
 **RN01:** Anúncio Básico
 
 O comerciante deve divulgar algumas informações básicas e obrigatórias sobre seu comércio, com o intuito de compor um anúncio básico e participar do catalogamento. As informações são:
@@ -48,16 +49,13 @@ O comerciante deve divulgar algumas informações básicas e obrigatórias sobre
 - Telefone
 - Lista de produtos/serviços disponíveis
 
-
 **RN02:** Anúncio Personalizável
 
 O comerciante tem direito sobre um espaço de divulgação, previamente alugado, podendo escolher quais outras informações (além das básicas) serão divulgadas no anúncio.
 
-
 **RN03:** Aluguel do Anúncio Personalizável
 
 O valor do aluguel do espaço de anúncio personalizável citado na RN02 terá uma faixa de valores, variantes entre os valores piso e teto, previamente estabelecidos, os demais valores dependerão da quantidade de serviços e/ou produtos disponíveis e cadastrados pelo comércio.
-
 
 **RN04:** Direito de Anonimato
 
